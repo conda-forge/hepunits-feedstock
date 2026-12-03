@@ -10,7 +10,7 @@ package:
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/hepunits-${{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/hepunits-${{ version }}.tar.gz
   sha256: 677cfe4f1c7d5d3cd05b58ec5df64fe057f747b22afc7ad88f0e89ae539a09d4
 
 build:
