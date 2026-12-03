@@ -1,17 +1,16 @@
 schema_version: 1
 
 context:
-  name: hepunits
-  version: "2.4.7"
-  python_min: '3.9'
+  version: "2.5.0"
+  python_min: '3.10'
 
 package:
-  name: ${{ name|lower }}
+  name: hepunits
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/hepunits-${{ version }}.tar.gz
-  sha256: dfbe9e9cdf265aeea1896352ca5eb50609e15d497a03c0466ba4a920763f6337
+  url: https://files.pythonhosted.org/packages/source/h/hepunits/hepunits-${{ version }}.tar.gz
+  sha256: 677cfe4f1c7d5d3cd05b58ec5df64fe057f747b22afc7ad88f0e89ae539a09d4
 
 build:
   number: 0
@@ -35,7 +34,9 @@ tests:
         - hepunits.constants
       pip_check: true
 
-      python_version: ${{ python_min }}.*
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
 about:
   summary: Units and constants in the HEP system of units
   license: BSD-3-Clause
